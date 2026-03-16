@@ -1,0 +1,16 @@
+#!/bin/bash
+#
+# Script to be launched in the Animation file directory
+# using two scripts from the OpenRadioss tools
+# https://github.com/OpenRadioss/Tools
+# to convert OpenRadioss results to vtk- and csv-format
+
+Rootname=$1
+
+for file in `ls ${Rootname}A*`
+do
+    animation_number=${file#"${Rootname}A"}
+    anim_to_vtk_linux64_gf $file > ${Rootname}_${animation_number}.vtk
+done
+
+th_to_csv_linux64_gf ${Rootname}T01

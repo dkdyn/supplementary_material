@@ -1,0 +1,4 @@
+Tension bar
+geometry: 100 mm x 10 mm x 10 mm (quadratic cross section)
+material: steel with E=210.000 MPa nu=0.3 and rho=7900e-12 t/mm^3
+bc: left end (x=0) fixed (ux=uy=uz=0) and force load F = 21 kN applied as ramp (0.0s ... 0.05s) and hold (0.05s ... 0.1s)
